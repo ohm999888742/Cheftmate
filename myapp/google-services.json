@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "102003115235",
+    "firebase_url": "https://chefmate-451-default-rtdb.firebaseio.com",
+    "project_id": "chefmate-451",
+    "storage_bucket": "chefmate-451.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102003115235:android:69421afcdd4f81331bf1d6",
+        "android_client_info": {
+          "package_name": "spu.chefmateapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnrbDjFXnmbzhoYm5IumwJMGHaNTZ7Hnw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

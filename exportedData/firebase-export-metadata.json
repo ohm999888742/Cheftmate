@@ -1,0 +1,7 @@
+{
+  "version": "14.1.0",
+  "dataconnect": {
+    "version": "14.1.0",
+    "path": "dataconnect_export"
+  }
+}
